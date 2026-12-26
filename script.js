@@ -127,7 +127,7 @@
     }
 
     ["style/img/Love.jpg", REJECT_IMAGE, ACCEPT_IMAGE].forEach((src) => {
-       ["style/img/Love.jpg", REJECT_IMAGE, ACCEPT_IMAGE].forEach((src) => {
+       ["Love.jpg", REJECT_IMAGE, ACCEPT_IMAGE].forEach((src) => {
         preload.src = src;
     });
 
