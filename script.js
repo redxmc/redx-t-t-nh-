@@ -1,8 +1,7 @@
 (() => {
     "use strict";
-    const REJECT_IMAGE = "style/img/Reject.jpg";
-    const ACCEPT_IMAGE = "style/img/Accept.jpg";
-
+    const REJECT_IMAGE = "Reject.jpg";
+   const ACCEPT_IMAGE = "Accept.jpg";
     const REJECT_TEXTS = [
         "Ủa... em bấm nhầm nút đúng không? Hỏi lại nha, làm người yêu anh nhé?",
         "Đừng từ chối vội mà... anh đợi câu trả lời này lâu lắm rồi đó.",
@@ -128,7 +127,7 @@
     }
 
     ["style/img/Love.jpg", REJECT_IMAGE, ACCEPT_IMAGE].forEach((src) => {
-        const preload = new Image();
+       ["style/img/Love.jpg", REJECT_IMAGE, ACCEPT_IMAGE].forEach((src) => {
         preload.src = src;
     });
 
