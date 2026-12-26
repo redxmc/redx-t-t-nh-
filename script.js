@@ -1,7 +1,8 @@
 (() => {
     "use strict";
     const REJECT_IMAGE = "Reject.jpg";
-   const ACCEPT_IMAGE = "Accept.jpg";
+    const ACCEPT_IMAGE = "Accept.jpg";
+
     const REJECT_TEXTS = [
         "Ủa... em bấm nhầm nút đúng không? Hỏi lại nha, làm người yêu anh nhé?",
         "Đừng từ chối vội mà... anh đợi câu trả lời này lâu lắm rồi đó.",
@@ -59,7 +60,7 @@
         playHover() {
             const now = performance.now();
             if (now - this.lastHoverAt < 90) return;
-          src="Accept.jpg"
+            this.lastHoverAt = now;
             this.playTone({
                 freqStart: 540,
                 freqEnd: 680,
@@ -73,8 +74,8 @@
     const sfx = new SoundEngine();
 
     // === DOM Elements ===
-       <audio id="bgMusic" src="nhac.mp3" preload="auto" loop></audio>
-        <script src="script.js"></script>
+    const body = document.body;
+    const bgMusic = document.getElementById("bgMusic");
     const mainCard = document.getElementById("mainCard");
 
     const questionView = document.getElementById("questionView");
@@ -126,7 +127,8 @@
         })();
     }
 
-       ["Love.jpg", REJECT_IMAGE, ACCEPT_IMAGE].forEach((src) => {
+    ["Love.jpg", REJECT_IMAGE, ACCEPT_IMAGE].forEach((src) => {
+        const preload = new Image();
         preload.src = src;
     });
 
