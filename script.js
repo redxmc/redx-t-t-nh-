@@ -59,7 +59,7 @@
         playHover() {
             const now = performance.now();
             if (now - this.lastHoverAt < 90) return;
-            this.lastHoverAt = now;
+          src="Accept.jpg"
             this.playTone({
                 freqStart: 540,
                 freqEnd: 680,
@@ -73,8 +73,8 @@
     const sfx = new SoundEngine();
 
     // === DOM Elements ===
-    const body = document.body;
-    const bgMusic = document.getElementById("bgMusic");
+       <audio id="bgMusic" src="nhac.mp3" preload="auto" loop></audio>
+        <script src="script.js"></script>
     const mainCard = document.getElementById("mainCard");
 
     const questionView = document.getElementById("questionView");
